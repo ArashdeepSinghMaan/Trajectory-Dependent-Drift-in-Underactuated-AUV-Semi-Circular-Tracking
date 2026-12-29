@@ -1,0 +1,28 @@
+running develop
+running egg_info
+creating auv_drift_control.egg-info
+writing auv_drift_control.egg-info/PKG-INFO
+writing dependency_links to auv_drift_control.egg-info/dependency_links.txt
+writing entry points to auv_drift_control.egg-info/entry_points.txt
+writing requirements to auv_drift_control.egg-info/requires.txt
+writing top-level names to auv_drift_control.egg-info/top_level.txt
+writing manifest file 'auv_drift_control.egg-info/SOURCES.txt'
+reading manifest file 'auv_drift_control.egg-info/SOURCES.txt'
+writing manifest file 'auv_drift_control.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/lib/python3.12/site-packages/auv-drift-control.egg-link (link to .)
+Installing analyze script to /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/lib/auv_drift_control
+Installing experiment script to /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/lib/auv_drift_control
+
+Installed /home/arash-maan/auv_drfit_control_ws/build/auv_drift_control
+running symlink_data
+creating /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/share/ament_index
+creating /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/share/ament_index/resource_index
+creating /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/share/ament_index/resource_index/packages
+symbolically linking /home/arash-maan/auv_drfit_control_ws/build/auv_drift_control/resource/auv_drift_control -> /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/share/ament_index/resource_index/packages
+symbolically linking /home/arash-maan/auv_drfit_control_ws/build/auv_drift_control/package.xml -> /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/share/auv_drift_control
+symbolically linking /home/arash-maan/auv_drfit_control_ws/build/auv_drift_control/README.md -> /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/share/auv_drift_control
+creating /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/share/auv_drift_control/config
+symbolically linking /home/arash-maan/auv_drfit_control_ws/build/auv_drift_control/config/controller.yaml -> /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/share/auv_drift_control/config
+creating /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/share/auv_drift_control/launch
+symbolically linking /home/arash-maan/auv_drfit_control_ws/build/auv_drift_control/launch/experiment.launch.py -> /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/share/auv_drift_control/launch

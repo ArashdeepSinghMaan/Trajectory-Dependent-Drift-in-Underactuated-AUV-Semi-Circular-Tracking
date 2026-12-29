@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: auv-drift-control
+Version: 0.1.0
+Summary: Sideslip compensated LOS AUV experiment
+Maintainer: Research package maintainer
+Maintainer-email: maintainer@example.org
+License: Apache-2.0

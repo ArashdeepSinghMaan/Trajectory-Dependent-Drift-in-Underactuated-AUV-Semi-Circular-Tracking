@@ -1,0 +1,30 @@
+[0.825s] Invoking command in '/home/arash-maan/auv_drfit_control_ws/build/auv_drift_control': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arash-maan/auv_drfit_control_ws/build/auv_drift_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arash-maan/auv_drfit_control_ws/build/auv_drift_control/build --no-deps symlink_data
+[1.016s] running develop
+[1.133s] running egg_info
+[1.133s] creating auv_drift_control.egg-info
+[1.143s] writing auv_drift_control.egg-info/PKG-INFO
+[1.143s] writing dependency_links to auv_drift_control.egg-info/dependency_links.txt
+[1.143s] writing entry points to auv_drift_control.egg-info/entry_points.txt
+[1.143s] writing requirements to auv_drift_control.egg-info/requires.txt
+[1.143s] writing top-level names to auv_drift_control.egg-info/top_level.txt
+[1.143s] writing manifest file 'auv_drift_control.egg-info/SOURCES.txt'
+[1.166s] reading manifest file 'auv_drift_control.egg-info/SOURCES.txt'
+[1.166s] writing manifest file 'auv_drift_control.egg-info/SOURCES.txt'
+[1.178s] running build_ext
+[1.179s] Creating /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/lib/python3.12/site-packages/auv-drift-control.egg-link (link to .)
+[1.180s] Installing analyze script to /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/lib/auv_drift_control
+[1.180s] Installing experiment script to /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/lib/auv_drift_control
+[1.180s] 
+[1.180s] Installed /home/arash-maan/auv_drfit_control_ws/build/auv_drift_control
+[1.181s] running symlink_data
+[1.181s] creating /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/share/ament_index
+[1.181s] creating /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/share/ament_index/resource_index
+[1.181s] creating /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/share/ament_index/resource_index/packages
+[1.181s] symbolically linking /home/arash-maan/auv_drfit_control_ws/build/auv_drift_control/resource/auv_drift_control -> /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/share/ament_index/resource_index/packages
+[1.181s] symbolically linking /home/arash-maan/auv_drfit_control_ws/build/auv_drift_control/package.xml -> /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/share/auv_drift_control
+[1.181s] symbolically linking /home/arash-maan/auv_drfit_control_ws/build/auv_drift_control/README.md -> /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/share/auv_drift_control
+[1.181s] creating /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/share/auv_drift_control/config
+[1.181s] symbolically linking /home/arash-maan/auv_drfit_control_ws/build/auv_drift_control/config/controller.yaml -> /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/share/auv_drift_control/config
+[1.181s] creating /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/share/auv_drift_control/launch
+[1.181s] symbolically linking /home/arash-maan/auv_drfit_control_ws/build/auv_drift_control/launch/experiment.launch.py -> /home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/share/auv_drift_control/launch
+[1.203s] Invoked command in '/home/arash-maan/auv_drfit_control_ws/build/auv_drift_control' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arash-maan/auv_drfit_control_ws/build/auv_drift_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arash-maan/auv_drfit_control_ws/install/auv_drift_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arash-maan/auv_drfit_control_ws/build/auv_drift_control/build --no-deps symlink_data

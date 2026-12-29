@@ -1,0 +1,3 @@
+[console_scripts]
+analyze = auv_drift_control.analyze:main
+experiment = auv_drift_control.node:main

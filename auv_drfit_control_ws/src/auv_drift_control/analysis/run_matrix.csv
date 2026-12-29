@@ -1,0 +1,16 @@
+run_id,radius_m,speed_mps,direction,repeat,nominal_duration_s,status
+R5_V05_1,5,0.5,1,1,31.41592653589793,planned_pending_feasibility
+R5_V05_2,5,0.5,1,2,31.41592653589793,planned_pending_feasibility
+R5_V05_3,5,0.5,1,3,31.41592653589793,planned_pending_feasibility
+R10_V05_1,10,0.5,1,1,62.83185307179586,planned_pending_feasibility
+R10_V05_2,10,0.5,1,2,62.83185307179586,planned_pending_feasibility
+R10_V05_3,10,0.5,1,3,62.83185307179586,planned_pending_feasibility
+R15_V05_1,15,0.5,1,1,94.24777960769379,planned_pending_feasibility
+R15_V05_2,15,0.5,1,2,94.24777960769379,planned_pending_feasibility
+R15_V05_3,15,0.5,1,3,94.24777960769379,planned_pending_feasibility
+R10_V03_1,10,0.3,1,1,104.71975511965978,planned_pending_feasibility
+R10_V03_2,10,0.3,1,2,104.71975511965978,planned_pending_feasibility
+R10_V03_3,10,0.3,1,3,104.71975511965978,planned_pending_feasibility
+R10_V07_1,10,0.7,1,1,44.87989505128276,planned_pending_feasibility
+R10_V07_2,10,0.7,1,2,44.87989505128276,planned_pending_feasibility
+R10_V07_3,10,0.7,1,3,44.87989505128276,planned_pending_feasibility

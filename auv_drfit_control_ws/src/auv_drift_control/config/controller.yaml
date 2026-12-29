@@ -1,0 +1,17 @@
+auv_drift_experiment:
+  ros__parameters:
+    speed_kp: 20.0
+    speed_ki: 2.0
+    drag_ff: 6.2282
+    lookahead: 3.0
+    heading_kp: 0.35
+    yaw_kp: 2.5
+    yaw_ki: 0.3
+    fin_rate: 0.15
+    thrust_max: 2.5
+    fin_max: 0.261799
+    min_steer_speed: 0.12
+    beta_tau: 0.5
+    beta_limit: 0.8
+    r_max: 0.35
+    log_hz: 20.0
