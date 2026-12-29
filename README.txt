@@ -1,62 +1,63 @@
-AUV SC-LOS formal campaign — analysis snapshot before one retry
-=============================================================
+AUV SC-LOS completed experimental campaign
+==========================================
 Sources: res.zip (eight run01 + 17 m pilot); 2.zip (eight run02,
-eight run03 + 16 m pilot). Formal runs only in condition summaries;
-exploratory pilots excluded. No earlier pilot data pooled.
-24 formal attempts, 23 evaluable terminal outcomes (17 completed, 3
-path departures, 3 endpoint misses), 1 interrupted (R25_V05_run03).
-The 25 m / 0.5 m/s group therefore has n=2 evaluable repetitions.
-Keep the interrupted attempt and acquire R25_V05_run03_retry.
-Do not describe its interruption as path-following failure.
+eight run03 + 16 m pilot); five newly supplied CSV/JSON/environment triplets.
+31 recorded attempts, 30 evaluable terminal outcomes, 24 successful paths,
+3 path departures, 3 endpoint misses, 1 interrupted. 82,957 logged samples
+including 2,555 from interrupted R25_V05_run03 (80,402 evaluable samples).
+Primary campaign: 25 attempts, 24 evaluable, 18 successful, 6 failed.
+Follow-up: six successful observations, three each at 16 m and 17 m,
+including the first exploratory trial for each. Exclude earlier development
+pilots from the condition means. Retry R25_V05_run03_retry replaces the
+interrupted attempt for the primary analysis; retain the interrupted record.
+All ten distinct conditions have n=3 evaluable observations. Follow-up levels
+were chosen after the initial results, not part of the original matrix.
 
 Metrics and scope
 -----------------
-Spatial metrics: first forward passage on the recorded path coordinate,
+Spatial metrics: first forward passage on recorded path coordinate,
 with endpoint interpolation and <=0.02 m arc-length spacing, matching
-the original package analyze.py. Integrate absolute signed outward CTE
-by trapezoid; divide by covered span. Full-success spatial metrics are
-only populated for completed paths with full coverage. The 10 m run's
-covered spatial mean is partial; the 15 m run has full angular coverage
-but failed the 1 m endpoint acceptance criterion. Neither is a successful
-full-path result. Max cross is maximum logged sample (not an interpolated
-or continuous-time maximum). Terminal cross is signed and interpolated
-at final angular crossing, when present. Endpoint distance is measured
-at last logged sample, which can be after angular crossing and thus can
-vary with logger/termination timing. Time RMSE, IAE and angle metrics
-use the recorded evaluation interval; trapezoidal weighting, finite
-adjacent samples only. Course/sideslip undefined at low speed are excluded.
-Command saturation is time-weighted over adjacent logged samples with
-command_applied == 1 and finite flags. This is controller demand saturation,
-not measured joint saturation. Tail metrics are sample means over final
-30 s; fin means exclude nonapplied terminal commands.
-Condition means and sample SD (ddof=1) use run-level metrics, not samples
-as independent trials. Interrupted attempt excluded from condition means.
-For failed conditions, the covered-arc metrics describe their failed
-outcomes only; their values are not pooled with successful full-path ones.
-All figures show formal runs only unless explicitly marked exploratory.
-The curvature transition figure uses a log scale to reveal large changes
-and distinguishes failure, partial coverage, and single exploratory points.
+original package analyze.py. Trapezoidal integration of absolute outward CTE,
+divided by covered span. Full-success metrics populated only for successful
+complete arcs. 10 m covered mean is partial (~78.4%); 15 m has full angular
+coverage but fails the 1 m endpoint tolerance. Max cross = maximum logged
+sample, not continuous maximum. Terminal cross is signed and interpolated
+at the final angular crossing; endpoint distance is at the last logged sample.
+Time RMSE, IAE and angle metrics use recorded evaluation interval with
+trapezoidal time weighting and finite adjacent samples only. Course and beta
+undefined at low speed are excluded. Command saturation is time-weighted over
+adjacent finite samples with command_applied == 1. It is demand saturation,
+not observed joint saturation. Tail metrics: sample mean over final 30 s;
+fin means exclude nonapplied terminal commands. Condition mean and sample SD
+(ddof=1) use run-level values, not individual samples as independent trials.
+Interrupted attempt excluded from all condition metrics. Failure covered-arc
+metrics are not pooled with successful full-path metrics. Curvature plots
+include the separately labeled follow-up conditions. Representative traces
+are run01 for original conditions and pilot01 for follow-up conditions.
 
-Audit
------
-All 26 logs match recorded row counts, strictly increasing times and
-stamps, zero initial planar velocity and yaw rate; logged parameters match
-except radius, speed, output. ROS Jazzy and Gazebo 8.15.0 in environment logs.
-Fin feedback absent. Effective logging ~16.64–16.67 Hz; nominal 20 Hz.
-No logged per-run source/SDF hash. SHA256 in audit refers to CSV file only.
-Nearly deterministic numerical repeatability, not disturbance robustness.
-16 m success is one exploratory trial; no hard minimum radius established.
-Observed saturated yaw rate at 10–15 m is not a global physical bound;
-16 m sustained higher yaw with smaller commanded fin angle. Separate
-actuator mapping and measured joint angles needed for physical conclusions.
+Audit and limitations
+---------------------
+All 31 logs match row counts, monotonic time and stamps; zero initial planar
+velocity and yaw rate. Logged parameters agree except radius, speed and
+output. ROS Jazzy, Gazebo 8.15.0 in environment logs. Actual fin feedback
+absent; effective logging 16.64–16.67 Hz (configured 20 Hz). No recorded
+per-run source/SDF hash; audit SHA256 refers to CSV only. Observed numerical
+repeatability is not disturbance robustness. Observed outcomes: 15 m fails
+3/3 and 16 m succeeds 3/3, at desired surge 0.5 m/s from rest. Do not infer a
+universal minimum turning radius or monotonic feasibility without further
+tests. Saturated yaw rate at 10–15 m is not a global bound; 16 m sustains
+higher yaw rate with lower commanded fin angle. No causal conclusion about
+stall or achieved joint deflection is established. Geometric path following
+is not time-indexed trajectory tracking or localization drift.
 
 Reproduce
 ---------
 Requires Python, numpy, pandas, matplotlib. Extract res.zip and 2.zip into
-one input directory (only these two archives), then:
+one input directory with the five latest CSV/JSON/environment triplets (31
+arc logs total, no development pilots). Flatten archive folder names if
+needed; ensure matching sidecar filenames. Then run:
   python analyze_campaign.py INPUT_DIR OUTPUT_DIR
-package_analysis_reference.py contains the original spatial and temporal
-utility functions. The current script groups all evaluable attempts; if a
-retry is added it will count 3 evaluable and 4 total attempts at R25 V05.
-Review attempt IDs before interpreting any additional runs.
-PNG and vector PDF versions of figures supplied.
+package_analysis_reference.py contains the original spatial/temporal helpers.
+Script asserts expected completed campaign counts. PNG and vector PDF
+figures are included. All condition summaries are also available as separate
+primary and critical-radius tables. attempt_manifest.csv documents inclusion.
