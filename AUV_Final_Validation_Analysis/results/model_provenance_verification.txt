@@ -1,0 +1,17 @@
+Original user-uploaded dynamics_matrix.zip model SHA256: 45a74f038e0b6f74419004a22f96c13151799db6a6a4fab5eb7dae3b985990bb
+Corrected +X model SHA256: 49f9764551efae500cc38c92b33b9bccd4fe74233d71fd7f7ae04fef9bc7333f
+Reconstructed with sensor-only JointStatePublisher plugin SHA256: 9d2b81c2221edc1839a73d6e6e228d6f7a2e4a3bd1efcca62b012a6f700be261
+Both reconstructed hashes exactly match the hashes recorded in the two test cohorts. Difference follows; this establishes the file-byte difference, not independent evidence of the active Gazebo resource path.
+--- corrected_model.sdf
++++ model_with_joint_state_plugin.sdf
+@@ -482,5 +482,9 @@
+           <nRabsR>-632.698957</nRabsR>
+           <nR>0</nR>
+         </plugin>
++      <plugin filename="gz-sim-joint-state-publisher-system" name="gz::sim::systems::JointStatePublisher">
++      <joint_name>vertical_fins_joint</joint_name>
++      <topic>/auv_drift/fin_joint_state</topic>
++    </plugin>
+   </model>
+ </sdf>
+
